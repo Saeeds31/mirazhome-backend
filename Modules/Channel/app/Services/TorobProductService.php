@@ -333,7 +333,7 @@ class TorobProductService
 
     protected function extractProductIdentifierFromUrl(string $url): ?int
     {
-        // https://api.sismonijavid.ir/product/34/  →  34
+        // https://api.mirazhome.ir/product/34/  →  34
         if (preg_match('#/product/([^/?#]+)#', $url, $m)) {
             return urldecode($m[1]);
         }
@@ -354,7 +354,7 @@ class TorobProductService
 
     protected function buildProductUrl(Product $product, ProductVariant $variant): string
     {
-        $base = rtrim(config('app.front_url', 'https://sismonijavid.ir'), '/');
+        $base = rtrim(config('app.front_url', 'https://mirazhome.ir'), '/');
 
         // اگه slug داره، از slug استفاده کن؛ وگرنه id
         $identifier = $product->slug ?: $product->id;

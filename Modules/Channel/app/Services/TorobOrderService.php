@@ -61,7 +61,7 @@ class TorobOrderService
 
     protected function products(Order $order): array
     {
-        $base = rtrim(config('app.front_url', 'https://sismonijavid.ir'), '/');
+        $base = rtrim(config('app.front_url', 'https://mirazhome.ir'), '/');
 
         return $order->items
             ->filter(fn($item) => $item->product)
