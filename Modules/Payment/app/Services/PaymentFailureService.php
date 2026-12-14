@@ -51,6 +51,9 @@ class PaymentFailureService
             if ($order->payment_status === 'failed') {
                 return;
             }
+            if ($order->payment_status === 'paid') {
+                return;
+            }
             // s31
             $verifiedTransaction = $order->gatewayTransactions()
                 ->whereNotNull('verify_data')
