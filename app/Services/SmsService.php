@@ -29,7 +29,7 @@ class SmsService
     public function sendText($mobile, $text)
     {
 
-        return Http::get("https://api.kavenegar.com/v1/58734E58626A776F504146536367354A643863484F7A5A34703838694E66336B6B5156546333665135524D3D/sms/send.json", [
+        return Http::get("https://api.kavenegar.com/v1/48724731656A5944792B515A452B7A574E57662F4775766B7A6A6537796550557678524932594733706E773D/sms/send.json", [
             'receptor' => $mobile,
             'message' => $text,
             'sender' => '1000066006700'
